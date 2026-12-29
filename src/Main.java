@@ -2,8 +2,8 @@ import java.util.Scanner;
 public class Main{
     private static Scanner scanner= new Scanner(System.in);
     public static void main(String[] args){
-        Patient p1= new Patient("Aru", 34, "Flu", 5000.0);
-        Patient p2 =new Patient("Timur", 8, "Cold", 1500.0);
+        Patient p1= new Patient("Aru", 34, "Flu", 4000.0);
+        Patient p2 =new Patient("Timur", 8, "Cold", 7000.0);
         Patient p3 = new Patient();
         p3.setName("Dana");
         p3.setAge(27);

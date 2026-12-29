@@ -54,7 +54,7 @@ public class Patient extends Person implements Billable{
     }
     @Override
     public String toString() {
-        return super.toString() + diagnosis +" "+
-                "outstandingBalance" + outstandingBalance;
+        return super.toString() + " Diagnosis:"+diagnosis +" "+
+                "Outstanding Balance:" + outstandingBalance;
     }
 }

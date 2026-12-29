@@ -35,8 +35,8 @@ public class Doctor extends Person{
     @Override
     public void displayInfo(){
         super.displayInfo();
-        System.out.println("Specialization"+specialization);
-        System.out.println("Salary"+salary);
+        System.out.println("Specialization: "+specialization);
+        System.out.println("Salary: "+salary);
     }
     @Override
     public  String toString(){
