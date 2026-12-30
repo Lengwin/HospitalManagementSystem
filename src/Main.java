@@ -2,42 +2,46 @@ import java.util.Scanner;
 public class Main{
     private static Scanner scanner= new Scanner(System.in);
     public static void main(String[] args){
-        Patient p1= new Patient("Aru", 34, "Flu", 4000.0);
-        Patient p2 =new Patient("Timur", 8, "Cold", 7000.0);
-        Patient p3 = new Patient();
-        p3.setName("Dana");
-        p3.setAge(27);
-        p3.setDiagnosis("Headache");
-        Patient[] patients={p1,p2,p3};
-        Doctor d1 = new Doctor("Askar", 45, "Cardiology", 700000.0);
-        Doctor d2 = new Doctor("Leyla", 51, "Pediatrics", 620000.0);
-        Doctor d3 = new Doctor();
-        d3.setName("Madina");
-        d3.setAge(39);
-        d3.setSpecialization("Neurology");
-        d3.setSalary(650000.0);
-        Doctor[] doctors = {d1,d2,d3};
+        Patient[] patients = new Patient[3];
+        patients[0] = new Patient("Aru", 34, "Flu", 4000.0);
+        patients[1] = new Patient("Timur", 8, "Cold", 7000.0);
+        patients[2] = new Patient();
+        patients[2].setName("Dana");
+        patients[2].setAge(27);
+        patients[2].setDiagnosis("Headache");
+        Doctor[] doctors = new Doctor[3];
+        doctors[0] = new Doctor("Askar", 45, "Cardiology", 700000.0);
+        doctors[1] = new Doctor("Leyla", 51, "Pediatrics", 620000.0);
+        doctors[2] = new Doctor();
+        doctors[2].setName("Madina");
+        doctors[2].setAge(39);
+        doctors[2].setSpecialization("Neurology");
+        doctors[2].setSalary(650000.0);
+
+        for (Doctor d : doctors) {
+            d.displayInfo();
+        }
         Department dep1 = new Department(
-                "Cardiology", new Doctor[]{d1}
+                "Cardiology", new Doctor[]{doctors[0]}
         );
 
         Department dep2 = new Department(
-                "Other Departments", new Doctor[]{d2, d3}
+                "Other Departments", new Doctor[]{doctors[1], doctors[2]}
         );
         Department[] departments = {dep1, dep2};
         Appointment a1 = new Appointment(
-                p1, d1, "2026-12-30", "10:00", "Room 101"
+                patients[0], doctors[0], "2026-12-30", "10:00", "Room 101"
         );
 
         Appointment a2 = new Appointment(
-                p2, d2, "2026-12-30", "11:00", "Room 102"
+                patients[1], doctors[1], "2026-12-30", "11:00", "Room 102"
         );
 
         Appointment a3 = new Appointment(
-                p3, d3, "2026-12-31", "12:00", "Room 103"
+                patients[2], doctors[2], "2026-12-31", "12:00", "Room 103"
         );
         Appointment[] appointments = {a1, a2, a3};
-        Person[] people={p1,p2,p3,d1,d2,d3};
+        Person[] people={patients[0],patients[1],patients[2],doctors[0],doctors[1],doctors[2]};
         for(Person person : people){
             person.displayInfo();
         }
