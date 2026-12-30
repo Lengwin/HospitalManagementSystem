@@ -1,6 +1,8 @@
 import java.util.Scanner;
 public class Main{
     private static Scanner scanner= new Scanner(System.in);
+    private static Object patients;
+
     public static void main(String[] args){
         Patient[] patients = new Patient[3];
         patients[0] = new Patient("Aru", 34, "Flu", 4000.0);
@@ -180,6 +182,5 @@ public class Main{
             System.out.println("Invalid input. Please enter a valid number.");
         }
         } while (choice != 0);
-
     }
 }
